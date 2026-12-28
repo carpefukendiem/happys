@@ -2,13 +2,13 @@ const locations = [
   {
     city: 'Santa Barbara',
     name: "Happy's Collision Center",
-    address: '135 S Milpas St, Santa Barbara, CA 93103',
-    phone: '(805) 500-0335',
-    phoneTel: '8055000335',
-    hours: 'Closed · Opens 9 AM',
+    address: '425 East Haley St, Santa Barbara, CA 93101',
+    phone: '(805) 730-7724',
+    phoneTel: '+18057307724',
+    hours: 'Mon–Fri: 8:00 AM – 6:00 PM · Sat–Sun closed',
     rating: '4.7 Stars (107 Reviews)',
-    mapUrl: 'https://www.google.com/maps?q=135+S+Milpas+St,+Santa+Barbara,+CA+93103&output=embed',
-    directionsUrl: 'https://www.google.com/maps/dir//135+S+Milpas+St,+Santa+Barbara,+CA+93103',
+    mapUrl: 'https://www.google.com/maps?q=425+East+Haley+St,+Santa+Barbara,+CA+93101&output=embed',
+    directionsUrl: 'https://www.google.com/maps/dir//425+East+Haley+St,+Santa+Barbara,+CA+93101',
   },
 ];
 
