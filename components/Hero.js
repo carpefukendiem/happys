@@ -38,7 +38,7 @@ export default function Hero() {
         </p>
         <div className="hero-actions" data-animate="fade-up" data-delay="300">
           <Link href="#contact" className="btn btn-primary">Get a Free Estimate</Link>
-          <a href="tel:8055000335" className="btn btn-outline">Call (805) 500-0335</a>
+          <a href="tel:+18057307724" className="btn btn-outline">Call (805) 730-7724</a>
         </div>
         <div className="hero-stats" data-animate="fade-up" data-delay="400">
           <div className="stat">
