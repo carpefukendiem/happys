@@ -29,7 +29,7 @@ export default function Header() {
       <div className="header-inner">
         <Link href="#" className="logo-link">
           <Image
-            src="/images/happys-logo.png"
+            src="/images/happys-logo-red.png"
             alt="Happy's Collision Center"
             width={230}
             height={62}

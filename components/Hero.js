@@ -18,22 +18,12 @@ export default function Hero() {
         <div className="hero-noise"></div>
       </div>
       <div className="hero-content">
-        <div className="hero-badge" data-animate="fade-up">
-          <Image
-            src="/images/happys-logo.png"
-            alt="Happy's Collision Center"
-            width={230}
-            height={62}
-            className="hero-site-logo"
-            priority
-          />
-        </div>
         <h1 className="hero-title" data-animate="fade-up" data-delay="100">
           Expert Collision Repair<br />
           <span className="hero-accent">You Can Trust</span>
         </h1>
         <p className="hero-subtitle" data-animate="fade-up" data-delay="200">
-          Santa Barbara&apos;s trusted auto body repair specialists.<br className="hide-mobile" />
+          Santa Barbara&apos;s trusted auto body repair specialists.{' '}<br className="hide-mobile" />
           I-CAR certified technicians. 5-year nationwide warranty.
         </p>
         <div className="hero-actions" data-animate="fade-up" data-delay="300">
